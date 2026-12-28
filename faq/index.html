@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN" id="root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作者问答与信息确认 · 鹭誌 The New Amoyer</title>
+<meta name="description" content="鹭誌 The New Amoyer 作者问答与信息确认表：创刊、稿费、版权、发布前确认、作品规格。Author Q&A and confirmation for The New Amoyer.">
+<link rel="canonical" href="https://newamoyer.com/faq/">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root{
+    --ink:#2a2724; --body:#3c3833; --soft:#5c564e; --faint:#cfc6b6; --line:#e0d9cc; --paper:#fffefb;
+    --serif:'Cormorant Garamond','Songti SC','STSong',serif;
+    --cn:'Songti SC','STSong','PingFang SC',serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{background:var(--paper);color:var(--ink);font-family:var(--serif);
+       -webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100%}
+  .langbtn{position:absolute;top:22px;right:26px;font-family:var(--serif);font-size:13px;
+           letter-spacing:.22em;color:var(--soft);background:none;border:none;cursor:pointer;
+           padding:6px 2px;border-bottom:1px solid transparent;transition:.25s;text-transform:uppercase}
+  .langbtn:hover,.langbtn:focus-visible{color:var(--ink);border-bottom-color:var(--ink);outline:none}
+  .page{flex:1;width:100%;max-width:720px;margin:0 auto;padding:72px 24px 48px;position:relative}
+  .hero{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .eyebrow{font-family:var(--cn);font-size:12px;letter-spacing:.18em;color:var(--soft);margin-bottom:36px;line-height:1.7}
+  .masthead-link{display:block}
+  .masthead{display:block;width:min(100%,520px);height:auto;margin:0 auto}
+  .rule{display:flex;align-items:center;gap:14px;margin:36px 0}
+  .rule .l{width:54px;height:1px;background:var(--faint)}
+  .rule .d{width:4px;height:4px;border:1px solid var(--faint);transform:rotate(45deg)}
+  .statement{font-family:var(--cn);font-size:clamp(20px,3vw,26px);font-weight:400;line-height:1.7;color:var(--body);letter-spacing:.08em}
+  html[lang="en"] .statement{font-family:var(--serif);letter-spacing:.02em;font-size:clamp(26px,4vw,34px)}
+  .lede{margin-top:18px;font-family:var(--cn);font-size:14px;line-height:1.95;color:var(--body);letter-spacing:.03em;max-width:32em}
+  html[lang="en"] .lede{font-family:var(--serif);font-size:18px;line-height:1.65;letter-spacing:.01em}
+  .toc{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin:36px 0 8px;
+       font-family:var(--cn);font-size:12px;letter-spacing:.16em}
+  html[lang="en"] .toc{font-family:var(--serif);letter-spacing:.12em;font-size:14px}
+  .toc a{color:var(--soft);text-decoration:none;border-bottom:1px solid transparent}
+  .toc a:hover,.toc a:focus-visible{color:var(--ink);border-bottom-color:var(--ink);outline:none}
+  .block{margin-top:56px}
+  .block h2{font-family:var(--cn);font-size:13px;font-weight:400;letter-spacing:.28em;color:var(--soft);text-align:center;margin-bottom:8px}
+  html[lang="en"] .block h2{font-family:var(--serif);letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+  .qa,.fields{list-style:none;counter-reset:item;margin-top:18px}
+  .qa li,.fields li{counter-increment:item;padding:22px 0;border-top:1px solid var(--line)}
+  .qa li:last-child,.fields li:last-child{border-bottom:1px solid var(--line)}
+  .qa h3,.fields h3{font-family:var(--cn);font-size:16px;font-weight:400;line-height:1.7;color:var(--ink);letter-spacing:.04em}
+  html[lang="en"] .qa h3,html[lang="en"] .fields h3{font-family:var(--serif);font-size:22px;letter-spacing:.01em;line-height:1.4}
+  .qa h3::before,.fields h3::before{content:counter(item,decimal-leading-zero);display:inline-block;min-width:2em;
+       font-family:var(--serif);font-size:13px;letter-spacing:.08em;color:var(--soft);font-weight:400}
+  .qa p,.fields p,.note{font-family:var(--cn);font-size:14px;line-height:1.95;color:var(--body);letter-spacing:.03em;margin-top:8px}
+  html[lang="en"] .qa p,html[lang="en"] .fields p,html[lang="en"] .note{font-family:var(--serif);font-size:18px;line-height:1.6;letter-spacing:.01em}
+  .note{margin-top:18px}
+  .note a,.fields a,.cta-alt a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+  .note a:hover,.fields a:hover,.cta-alt a:hover{border-bottom-color:var(--ink)}
+  .copybox{margin-top:28px;border:1px solid var(--line);padding:16px 18px 18px;background:#fff}
+  .copyhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+  .copyhead p{font-family:var(--cn);font-size:12px;letter-spacing:.16em;color:var(--soft)}
+  html[lang="en"] .copyhead p{font-family:var(--serif);font-size:14px;letter-spacing:.08em}
+  .copybtn{font-family:var(--cn);font-size:12px;letter-spacing:.12em;color:var(--ink);background:none;
+           border:none;border-bottom:1px solid var(--line);cursor:pointer;padding:2px 0}
+  html[lang="en"] .copybtn{font-family:var(--serif);font-size:15px}
+  .copybtn:hover,.copybtn:focus-visible{border-bottom-color:var(--ink);outline:none}
+  pre{white-space:pre-wrap;font-family:var(--cn);font-size:13.5px;line-height:1.9;color:var(--body);letter-spacing:.02em}
+  html[lang="en"] pre{font-family:var(--serif);font-size:17px;line-height:1.6}
+  .contact{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .qr{width:196px;height:196px;display:block;background:#fff;border:1px solid var(--line);margin-top:22px}
+  .cta-lead{font-family:var(--cn);font-size:14px;letter-spacing:.06em;color:var(--body);line-height:1.9;margin-top:22px;max-width:28em}
+  html[lang="en"] .cta-lead{font-family:var(--serif);font-size:18px;letter-spacing:.01em;font-style:italic}
+  .cta-alt{font-family:var(--cn);font-size:13px;color:var(--soft);margin-top:14px;letter-spacing:.04em;line-height:1.8}
+  html[lang="en"] .cta-alt{font-family:var(--serif);font-size:16px;font-style:italic}
+  .back{margin-top:28px;font-family:var(--cn);font-size:12px;letter-spacing:.16em}
+  html[lang="en"] .back{font-family:var(--serif);font-size:14px}
+  .back a{color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line)}
+  .back a:hover,.back a:focus-visible{color:var(--ink);border-bottom-color:var(--ink);outline:none}
+  footer{text-align:center;padding:28px 24px 36px;font-family:var(--cn);font-size:12px;letter-spacing:.04em;color:var(--soft);line-height:1.8}
+  html[lang="en"] footer{font-family:var(--serif);font-size:13px;letter-spacing:.02em}
+  footer .law{display:block;margin-top:8px;color:#6f6960;max-width:36em;margin-left:auto;margin-right:auto}
+  @media (max-width:560px){
+    .page{padding:64px 20px 36px}
+    .langbtn{top:16px;right:16px}
+    .eyebrow{letter-spacing:.1em;margin-bottom:28px}
+    .masthead{width:min(100%,420px)}
+    .qr{width:176px;height:176px}
+  }
+</style>
+</head>
+
+<body>
+  <div class="page">
+    <button class="langbtn" id="langbtn" type="button" aria-label="Switch language">EN</button>
+
+    <header class="hero">
+      <p class="eyebrow" id="t-eyebrow">作者说明 · For contributors</p>
+      <a class="masthead-link" href="../" aria-label="THE NEW AMOYER">
+        <img class="masthead" src="../masthead-the-new-amoyer-dark.png" width="959" height="179" alt="THE NEW AMOYER">
+      </a>
+      <div class="rule" aria-hidden="true"><span class="l"></span><span class="d"></span><span class="l"></span></div>
+      <h1 class="statement" id="t-title">作者问答与信息确认</h1>
+      <p class="lede" id="t-lede">创刊、稿费、版权、发布前确认和作品规格，一次写在这里。下面的确认表可以直接复制，填好后发回企业微信或邮箱。</p>
+    </header>
+
+    <nav class="toc" aria-label="本页目录">
+      <a href="#qa" id="t-toc1">创刊与授权</a>
+      <a href="#form" id="t-toc2">作者信息确认表</a>
+      <a href="#contact" id="t-toc3">联系编辑部</a>
+    </nav>
+
+    <section class="block" id="qa" aria-labelledby="t-qa-title">
+      <h2 id="t-qa-title">创刊与授权 Q&amp;A</h2>
+      <ol class="qa">
+        <li>
+          <h3 id="t-q1">什么时候创刊？鹭誌是一本什么样的刊物？</h3>
+          <p id="t-a1">《鹭誌 The New Amoyer》是一本面向厦门记忆的视觉艺术志，只做封面插画。2027 年 1 月 1 日创刊，创刊周（1 月 1 日至 7 日）每天一期。</p>
+        </li>
+        <li>
+          <h3 id="t-q2">有稿费吗？</h3>
+          <p id="t-a2">创刊展示阶段是非商业的城市文化展示，暂无稿费。发布时会署作者的名字。</p>
+        </li>
+        <li>
+          <h3 id="t-q3">版权归谁？以后如果做周边或联名呢？</h3>
+          <p id="t-a3">授权是非独家的，版权始终归作者。作者仍可以自己发表作品，或授权给别人。以后如果开发实体印品、周边或联名等商业项目，会单独另签分成协议，不会默认买断。</p>
+        </li>
+        <li>
+          <h3 id="t-q4">发布前会给我确认吗？</h3>
+          <p id="t-a4">会。排版加上纯英文刊头 THE NEW AMOYER，并配好美术馆展签文案之后，我们必定先发给作者本人确认，确认后才发布。</p>
+        </li>
+        <li>
+          <h3 id="t-q5">作品和原图有什么规格要求？</h3>
+          <p id="t-a5">手绘、数字插画、拼贴都可以；不收 AI 生成的作品，也不收摄影。竖版，约 3:4，约 200×273 毫米。JPG 或 PNG，长边不少于 2000 像素。画面顶部约 18% 留给刊头，关键细节不要放在这一块。</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block" id="form" aria-labelledby="t-form-title">
+      <h2 id="t-form-title">作者信息确认表</h2>
+      <p class="note" id="t-form-lead">每张封面旁边会配一段美术馆展签：作品标题、作者、作者简介和作品简介。请核对或补充下面几项，复制填好后，发回企业微信或 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>。</p>
+      <ol class="fields">
+        <li>
+          <h3 id="t-f1">署名名称</h3>
+          <p id="t-f1d">中文名、英文名或艺名，以及希望标注的社媒主页链接。</p>
+        </li>
+        <li>
+          <h3 id="t-f2">作品标题</h3>
+          <p id="t-f2d">没有标题也可以写「无题」，或请编辑部代拟。</p>
+        </li>
+        <li>
+          <h3 id="t-f3">作者简介</h3>
+          <p id="t-f3d">约 40–60 字。编辑部可以先代拟，再发给你修改。</p>
+        </li>
+        <li>
+          <h3 id="t-f4">作品简介</h3>
+          <p id="t-f4d">约 80–120 字。编辑部可以先代拟，再发给你修改。</p>
+        </li>
+        <li>
+          <h3 id="t-f5">无压缩原图</h3>
+          <p id="t-f5d">请用原文件发送，不要发截图。可以在企业微信里发送原图，或发到 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>，邮件标题写「鹭誌封面｜姓名｜作品名」。</p>
+        </li>
+      </ol>
+
+      <div class="copybox">
+        <div class="copyhead">
+          <p id="t-copy-label">可直接复制</p>
+          <button class="copybtn" id="copybtn" type="button">复制确认表</button>
+        </div>
+        <pre id="copytext"></pre>
+      </div>
+    </section>
+
+    <section class="block contact" id="contact" aria-labelledby="t-contact-title">
+      <h2 id="t-contact-title">联系编辑部</h2>
+      <img class="qr" src="../wecom-qr.png" width="396" height="396" alt="企业微信「联系我」二维码">
+      <p class="cta-lead" id="t-contact-lead">扫码加企业微信「鹭誌编辑部」，投稿、确认表和沟通都在这里。</p>
+      <p class="cta-alt" id="t-contact-alt">海外或不用微信？写信到 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a></p>
+      <p class="back"><a href="../" id="t-back">返回首页</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <span id="t-credit">刊头字体获上海摩登体授权使用。 · © 2027</span>
+    <span class="law" id="t-law">向《纽约客》封面艺术传统致敬的独立原创项目，与 The New Yorker / Condé Nast 无关联</span>
+  </footer>
+
+<script>
+  var LANG = 'zh';
+  var FORM = {
+    zh: [
+      '【鹭誌 The New Amoyer · 作者信息确认表】',
+      '1. 署名名称（中文 / 英文 / 艺名，及社媒主页链接）：',
+      '2. 作品标题：',
+      '3. 作者简介（约 40–60 字；如需编辑部代拟，写「请代拟」）：',
+      '4. 作品简介（约 80–120 字；如需编辑部代拟，写「请代拟」）：',
+      '5. 无压缩原图（企业微信发送原文件，或发至 hello@newamoyer.com）：'
+    ].join('\n'),
+    en: [
+      'The New Amoyer · Author confirmation',
+      '1. Credit name (Chinese / English / pen name, and social profile link):',
+      '2. Artwork title:',
+      '3. Author bio (about 40–60 Chinese characters; write “please draft” if you would like the editors to draft it):',
+      '4. Artwork introduction (about 80–120 Chinese characters; write “please draft” if you would like the editors to draft it):',
+      '5. Uncompressed original file (send the original in WeCom, or email hello@newamoyer.com):'
+    ].join('\n')
+  };
+  var I18N = {
+    zh: {
+      html: 'zh-CN', btn: 'EN', btnLabel: 'Switch to English',
+      title: '作者问答与信息确认 · 鹭誌 The New Amoyer',
+      eyebrow: '作者说明 · For contributors',
+      h1: '作者问答与信息确认',
+      lede: '创刊、稿费、版权、发布前确认和作品规格，一次写在这里。下面的确认表可以直接复制，填好后发回企业微信或邮箱。',
+      toc1: '创刊与授权', toc2: '作者信息确认表', toc3: '联系编辑部',
+      qa: '创刊与授权 Q&A',
+      q1: '什么时候创刊？鹭誌是一本什么样的刊物？',
+      a1: '《鹭誌 The New Amoyer》是一本面向厦门记忆的视觉艺术志，只做封面插画。2027 年 1 月 1 日创刊，创刊周（1 月 1 日至 7 日）每天一期。',
+      q2: '有稿费吗？',
+      a2: '创刊展示阶段是非商业的城市文化展示，暂无稿费。发布时会署作者的名字。',
+      q3: '版权归谁？以后如果做周边或联名呢？',
+      a3: '授权是非独家的，版权始终归作者。作者仍可以自己发表作品，或授权给别人。以后如果开发实体印品、周边或联名等商业项目，会单独另签分成协议，不会默认买断。',
+      q4: '发布前会给我确认吗？',
+      a4: '会。排版加上纯英文刊头 THE NEW AMOYER，并配好美术馆展签文案之后，我们必定先发给作者本人确认，确认后才发布。',
+      q5: '作品和原图有什么规格要求？',
+      a5: '手绘、数字插画、拼贴都可以；不收 AI 生成的作品，也不收摄影。竖版，约 3:4，约 200×273 毫米。JPG 或 PNG，长边不少于 2000 像素。画面顶部约 18% 留给刊头，关键细节不要放在这一块。',
+      form: '作者信息确认表',
+      formLead: '每张封面旁边会配一段美术馆展签：作品标题、作者、作者简介和作品简介。请核对或补充下面几项，复制填好后，发回企业微信或 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>。',
+      f1: '署名名称', f1d: '中文名、英文名或艺名，以及希望标注的社媒主页链接。',
+      f2: '作品标题', f2d: '没有标题也可以写「无题」，或请编辑部代拟。',
+      f3: '作者简介', f3d: '约 40–60 字。编辑部可以先代拟，再发给你修改。',
+      f4: '作品简介', f4d: '约 80–120 字。编辑部可以先代拟，再发给你修改。',
+      f5: '无压缩原图', f5d: '请用原文件发送，不要发截图。可以在企业微信里发送原图，或发到 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>，邮件标题写「鹭誌封面｜姓名｜作品名」。',
+      copyLabel: '可直接复制', copyBtn: '复制确认表', copied: '已复制',
+      contact: '联系编辑部',
+      contactLead: '扫码加企业微信「鹭誌编辑部」，投稿、确认表和沟通都在这里。',
+      contactAlt: '海外或不用微信？写信到 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>',
+      qrAlt: '企业微信「联系我」二维码',
+      back: '返回首页',
+      credit: '刊头字体获上海摩登体授权使用。 · © 2027',
+      law: '向《纽约客》封面艺术传统致敬的独立原创项目，与 The New Yorker / Condé Nast 无关联'
+    },
+    en: {
+      html: 'en', btn: '中', btnLabel: '切换到中文',
+      title: 'Author Q&A and confirmation · The New Amoyer',
+      eyebrow: 'For contributors · 作者说明',
+      h1: 'Author Q&A and confirmation',
+      lede: 'Launch, fees, copyright, approval before publishing, and file specs, in one place. Copy the confirmation form below, fill it in, and send it back on WeCom or by email.',
+      toc1: 'Launch and rights', toc2: 'Author confirmation', toc3: 'Contact the editors',
+      qa: 'Launch and rights',
+      q1: 'When does the magazine launch, and what is it?',
+      a1: 'The New Amoyer is a visual arts journal of Xiamen memory, made only of illustrated covers. It launches on 1 January 2027, with one issue a day through launch week, 1–7 January.',
+      q2: 'Is there a fee?',
+      a2: 'The launch presentation is a non-commercial showcase of city culture, and there is no fee for now. Each published cover carries the author’s name.',
+      q3: 'Who keeps the copyright, and what if there is later merchandise or a collaboration?',
+      a3: 'The licence is non-exclusive, and copyright always stays with the author. Authors may still publish the work themselves or license it to others. If printed editions, merchandise, or collaborations are developed later, that use is covered by a separate revenue-sharing agreement. Rights are not bought out by default.',
+      q4: 'Will I see it before it is published?',
+      a4: 'Yes. After the layout adds the English-only masthead THE NEW AMOYER and the museum-label text, we always send it to the author for confirmation, and publish only after that confirmation.',
+      q5: 'What are the artwork and file requirements?',
+      a5: 'Hand-drawn, digital, and collage work are all welcome. AI-generated work and photography are not accepted. Portrait, about 3:4, about 200×273 mm. JPG or PNG, long edge at least 2000 px. Keep the top ~18% free for the masthead, and keep key details out of that area.',
+      form: 'Author confirmation',
+      formLead: 'Each cover is accompanied by a museum-style label: artwork title, author, a short author bio, and an artwork introduction. Please check or add the items below, then copy the form, fill it in, and send it back on WeCom or to <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>.',
+      f1: 'Credit name', f1d: 'Chinese name, English name, or pen name, plus the social profile link you would like shown.',
+      f2: 'Artwork title', f2d: 'If there is no title, you may write “Untitled”, or ask the editors to suggest one.',
+      f3: 'Author bio', f3d: 'About 40–60 Chinese characters. The editors can draft this first for you to revise.',
+      f4: 'Artwork introduction', f4d: 'About 80–120 Chinese characters. The editors can draft this first for you to revise.',
+      f5: 'Uncompressed original', f5d: 'Please send the original file, not a screenshot. You can send the original in WeCom, or email it to <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a> with the subject “鹭誌封面｜姓名｜作品名”.',
+      copyLabel: 'Copy and fill in', copyBtn: 'Copy form', copied: 'Copied',
+      contact: 'Contact the editors',
+      contactLead: 'Scan to add The New Amoyer editors on WeCom. Submissions, this form, and questions all go there.',
+      contactAlt: 'Outside WeChat? Write to <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>',
+      qrAlt: 'WeCom contact QR code',
+      back: 'Back to home',
+      credit: 'Masthead typeface licensed from Shanghai Modeng. · © 2027',
+      law: 'An independent tribute to the cover-art tradition of The New Yorker. Not affiliated with The New Yorker / Condé Nast.'
+    }
+  };
+
+  function setText(id, value){ document.getElementById(id).textContent = value; }
+  function setHtml(id, value){ document.getElementById(id).innerHTML = value; }
+
+  function applyLang(l){
+    LANG = l;
+    var t = I18N[l];
+    document.documentElement.lang = t.html;
+    document.title = t.title;
+    var btn = document.getElementById('langbtn');
+    btn.textContent = t.btn;
+    btn.setAttribute('aria-label', t.btnLabel);
+    setText('t-eyebrow', t.eyebrow);
+    setText('t-title', t.h1);
+    setText('t-lede', t.lede);
+    setText('t-toc1', t.toc1);
+    setText('t-toc2', t.toc2);
+    setText('t-toc3', t.toc3);
+    setText('t-qa-title', t.qa);
+    setText('t-q1', t.q1); setText('t-a1', t.a1);
+    setText('t-q2', t.q2); setText('t-a2', t.a2);
+    setText('t-q3', t.q3); setText('t-a3', t.a3);
+    setText('t-q4', t.q4); setText('t-a4', t.a4);
+    setText('t-q5', t.q5); setText('t-a5', t.a5);
+    setText('t-form-title', t.form);
+    setHtml('t-form-lead', t.formLead);
+    setText('t-f1', t.f1); setText('t-f1d', t.f1d);
+    setText('t-f2', t.f2); setHtml('t-f2d', t.f2d);
+    setText('t-f3', t.f3); setText('t-f3d', t.f3d);
+    setText('t-f4', t.f4); setText('t-f4d', t.f4d);
+    setText('t-f5', t.f5); setHtml('t-f5d', t.f5d);
+    setText('t-copy-label', t.copyLabel);
+    document.getElementById('copybtn').textContent = t.copyBtn;
+    document.getElementById('copytext').textContent = FORM[l];
+    setText('t-contact-title', t.contact);
+    setText('t-contact-lead', t.contactLead);
+    setHtml('t-contact-alt', t.contactAlt);
+    document.querySelector('.qr').alt = t.qrAlt;
+    setText('t-back', t.back);
+    setText('t-credit', t.credit);
+    setText('t-law', t.law);
+  }
+
+  document.getElementById('langbtn').addEventListener('click', function(){
+    applyLang(LANG === 'zh' ? 'en' : 'zh');
+  });
+
+  document.getElementById('copybtn').addEventListener('click', function(){
+    var text = FORM[LANG];
+    var btn = document.getElementById('copybtn');
+    function done(){
+      btn.textContent = I18N[LANG].copied;
+      setTimeout(function(){ btn.textContent = I18N[LANG].copyBtn; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function(){});
+    } else {
+      var area = document.createElement('textarea');
+      area.value = text;
+      document.body.appendChild(area);
+      area.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(area);
+    }
+  });
+
+  applyLang('zh');
+</script>
+</body>
+</html>
