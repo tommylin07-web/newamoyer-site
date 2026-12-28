@@ -68,6 +68,12 @@
                     font-size:13px;letter-spacing:.08em;color:var(--soft);padding-top:.2em}
   html[lang="en"] .notes li{font-family:var(--serif);font-size:17px;line-height:1.65;letter-spacing:.01em}
 
+
+  .faq-link{margin-top:28px;text-align:center;font-family:var(--cn);font-size:13px;letter-spacing:.14em}
+  html[lang="en"] .faq-link{font-family:var(--serif);font-size:15px;letter-spacing:.08em}
+  .faq-link a{color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+  .faq-link a:hover,.faq-link a:focus-visible{color:var(--ink);border-bottom-color:var(--ink);outline:none}
+
   .socials{margin-top:48px;display:flex;align-items:center;justify-content:center;
            font-family:var(--serif);font-size:13px;letter-spacing:.18em;text-transform:uppercase}
   .socials a{color:var(--soft);text-decoration:none;transition:.25s}
@@ -151,6 +157,8 @@
       </ol>
     </section>
 
+    <p class="faq-link"><a href="/faq/" id="t-faq">作者问答与信息确认</a></p>
+
     <nav class="socials" aria-label="社交媒体">
       <a href="https://www.instagram.com/newamoyer/" target="_blank" rel="noopener">Instagram</a>
     </nav>
@@ -178,6 +186,7 @@
       g2:'手绘、数字插画、拼贴都可以；不收摄影和 AI 生成的作品。',
       g3:'非独家授权，版权始终归作者；创刊季为非商业展示，无稿费。以后如有商业开发，另签分成协议。',
       g4:'发布前会把加好刊头的效果图发给作者确认。',
+      faq:'作者问答与信息确认',
       credit:'刊头字体获上海摩登体授权使用。 · © 2027',
       law:'向《纽约客》封面艺术传统致敬的独立原创项目，与 The New Yorker / Condé Nast 无关联',
       qrAlt:'企业微信「联系我」二维码',
@@ -193,6 +202,7 @@
       g2:'Hand-drawn, digital and collage work welcome. No photography, no AI-generated work.',
       g3:'Non-exclusive licence; you keep the copyright. Launch season is a non-commercial showcase, without fees. Any future commercial use is covered by a separate revenue-sharing agreement.',
       g4:'Before publishing, we send you the cover mock-up with the masthead for approval.',
+      faq:'Author Q&A and confirmation',
       credit:'Masthead typeface licensed from Shanghai Modeng. · © 2027',
       law:'An independent tribute to the cover-art tradition of The New Yorker. Not affiliated with The New Yorker / Condé Nast.',
       qrAlt:'WeCom contact QR code',
@@ -210,6 +220,7 @@
     document.getElementById('t-g2').textContent=t.g2;
     document.getElementById('t-g3').textContent=t.g3;
     document.getElementById('t-g4').textContent=t.g4;
+    document.getElementById('t-faq').textContent=t.faq;
     document.getElementById('t-credit').textContent=t.credit;
     document.getElementById('t-law').textContent=t.law;
     document.querySelector('.qr').alt=t.qrAlt;
