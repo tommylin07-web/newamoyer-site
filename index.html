@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>THE NEW AMOYER</title>
-<meta name="description" content="一本只存在于插画里的厦门杂志。2027年1月1日创刊。An illustrated magazine for Amoy (Xiamen). Launching 1 January 2027.">
+<meta name="description" content="一本只存在于插画里的厦门杂志。2027年1月1日已创刊。An illustrated magazine for Amoy (Xiamen). Launched 1 January 2027.">
 <meta property="og:title" content="THE NEW AMOYER">
-<meta property="og:description" content="一本只存在于插画里的厦门杂志。2027年1月1日创刊，创刊那一周每天一张封面。">
-<meta property="og:image" content="https://newamoyer.com/masthead-the-new-amoyer-dark.png">
+<meta property="og:description" content="鹭誌 No.01｜《茶桌仔》· 陈花现。2027年1月1日已创刊。">
+<meta property="og:image" content="https://newamoyer.com/images/covers/no01-chenhuaxian.jpg">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
   :root{
@@ -44,6 +44,22 @@
              line-height:1.65;letter-spacing:.01em;max-width:22em}
 
   .art{margin:44px 0 0;width:100%;max-width:560px}
+
+  .issue{margin:8px 0 0;width:100%;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .issue-title{font-family:var(--cn);font-size:clamp(16px,2.6vw,20px);font-weight:400;
+               line-height:1.7;color:var(--ink);letter-spacing:.04em;max-width:28em}
+  html[lang="en"] .issue-title{font-family:var(--serif);font-size:clamp(20px,3vw,26px);
+               line-height:1.4;letter-spacing:.01em}
+  .cover{display:block;width:min(100%,420px);height:auto;margin:22px auto 0}
+  .issue-copy{margin-top:28px;width:100%;max-width:34em;text-align:left}
+  .issue-copy h3{font-family:var(--cn);font-size:13px;font-weight:400;letter-spacing:.22em;
+                 color:var(--soft);margin:22px 0 8px}
+  .issue-copy h3:first-child{margin-top:0}
+  html[lang="en"] .issue-copy h3{font-family:var(--serif);letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+  .issue-copy p{font-family:var(--cn);font-size:14px;line-height:1.95;color:var(--body);letter-spacing:.03em}
+  html[lang="en"] .issue-copy p{font-family:var(--serif);font-size:17px;line-height:1.65;letter-spacing:.01em}
+  .issue-copy .issue-more{margin-top:22px}
+  .issue-copy .issue-type{margin-top:12px;color:var(--soft)}
 
   .cta{margin-top:56px;padding-top:8px}
   .qr{width:196px;height:196px;display:block;background:#fff;border:1px solid var(--line)}
@@ -96,6 +112,9 @@
     .qr{width:176px;height:176px}
     .notes li{font-size:13.5px}
     html[lang="en"] .notes li{font-size:16px}
+    .cover{width:min(100%,340px)}
+    .issue-copy p{font-size:13.5px}
+    html[lang="en"] .issue-copy p{font-size:16px}
   }
 </style>
 </head>
@@ -104,11 +123,24 @@
     <button class="langbtn" id="langbtn" type="button" aria-label="Switch language">EN</button>
 
     <section class="hero" aria-labelledby="masthead-title">
-      <p class="eyebrow" id="t-eyebrow">2027年1月1日创刊 · Launching 1 January 2027</p>
+      <p class="eyebrow" id="t-eyebrow">2027年1月1日已创刊 · Launched 1 January 2027</p>
       <h1 id="masthead-title" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">THE NEW AMOYER</h1>
       <img class="masthead" src="masthead-the-new-amoyer-dark.png" width="959" height="179" alt="THE NEW AMOYER">
 
       <div class="rule" aria-hidden="true"><span class="l"></span><span class="d"></span><span class="l"></span></div>
+
+      <section class="issue" id="issue" aria-labelledby="t-issue-title">
+        <h2 class="issue-title" id="t-issue-title">鹭誌 No.01｜《茶桌仔》· 陈花现，NO.01，2027年1月1日</h2>
+        <img class="cover" id="t-cover" src="images/covers/no01-chenhuaxian.jpg" width="1200" height="1600" alt="鹭誌创刊号封面：陈花现《茶桌仔》">
+        <div class="issue-copy" id="t-issue-copy">
+          <h3>作品简介</h3>
+          <p>一道深灰拱门框住窗外的海。白发老人侧身坐在茶桌仔前，手里端着碗，桌上摆着红色茶壶、几只小茶杯和一只红色暖水瓶。左上角垂下一枝红花，右边探进一片芭蕉叶。远处山丘顶上立着一座圆顶小塔，天上飞过三只鸟。粗灰线勾轮廓，平涂淡彩，画的是闽南临海「茶桌仔」的一个午后。</p>
+          <h3>作者小传</h3>
+          <p>陈花现，本名陈文滨，厦门插画师、闽南传统彩绘作者，厦门市闽南传统彩绘技艺区级传承人。2012 年起从事闽南传统彩绘创作，作品以线描见长。</p>
+          <p class="issue-more">《鹭誌 The New Amoyer》今天创刊。鹭誌不是一本真的杂志，而是一个致敬《纽约客》的艺术家共创项目，用插画师的眼睛重新发现这座城市。创刊号用陈花现的《茶桌仔》开场，这一周每天会发一张厦门城市插画封面。</p>
+          <p class="issue-type">刊头字体获上海摩登体授权使用。</p>
+        </div>
+      </section>
 
       <p class="statement" id="t-statement">一本只存在于插画里的厦门杂志。2027 年 1 月 1 日创刊，创刊那一周每天一张封面。</p>
 
@@ -177,8 +209,11 @@
   var LANG='zh';
   var I18N={
     zh:{
-      eyebrow:'2027年1月1日创刊 · Launching 1 January 2027',
+      eyebrow:'2027年1月1日已创刊 · Launched 1 January 2027',
       statement:'一本只存在于插画里的厦门杂志。2027 年 1 月 1 日创刊，创刊那一周每天一张封面。',
+      issueTitle:'鹭誌 No.01｜《茶桌仔》· 陈花现，NO.01，2027年1月1日',
+      coverAlt:'鹭誌创刊号封面：陈花现《茶桌仔》',
+      issueCopy:'<h3>作品简介</h3><p>一道深灰拱门框住窗外的海。白发老人侧身坐在茶桌仔前，手里端着碗，桌上摆着红色茶壶、几只小茶杯和一只红色暖水瓶。左上角垂下一枝红花，右边探进一片芭蕉叶。远处山丘顶上立着一座圆顶小塔，天上飞过三只鸟。粗灰线勾轮廓，平涂淡彩，画的是闽南临海「茶桌仔」的一个午后。</p><h3>作者小传</h3><p>陈花现，本名陈文滨，厦门插画师、闽南传统彩绘作者，厦门市闽南传统彩绘技艺区级传承人。2012 年起从事闽南传统彩绘创作，作品以线描见长。</p><p class="issue-more">《鹭誌 The New Amoyer》今天创刊。鹭誌不是一本真的杂志，而是一个致敬《纽约客》的艺术家共创项目，用插画师的眼睛重新发现这座城市。创刊号用陈花现的《茶桌仔》开场，这一周每天会发一张厦门城市插画封面。</p><p class="issue-type">刊头字体获上海摩登体授权使用。</p>',
       lead:'添加鹭誌微信：thenewamoyer<br>（TheNewAmoyer | 鹭誌）。投稿和沟通都在这里。<br>加好友时请备注「投稿＋名字」。',
       alt:'备选：高清原图及海外作者投稿，可发送至 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>。邮件标题请写「鹭誌封面｜姓名｜作品名」，作品请附原文件。',
       notes:'征集须知',
@@ -193,8 +228,11 @@
       btn:'EN', html:'zh-CN', title:'THE NEW AMOYER'
     },
     en:{
-      eyebrow:'2027年1月1日创刊 · Launching 1 January 2027',
-      statement:'An illustrated magazine for Amoy (Xiamen). Launching 1 January 2027, with one cover a day through launch week.',
+      eyebrow:'2027年1月1日已创刊 · Launched 1 January 2027',
+      statement:'An illustrated magazine for Amoy (Xiamen). Launched 1 January 2027, with one cover a day through launch week.',
+      issueTitle:'The New Amoyer No.01 — Tea Table (茶桌仔) by Chen Huaxian, January 1, 2027',
+      coverAlt:'鹭誌创刊号封面：陈花现《茶桌仔》',
+      issueCopy:'<h3>Artwork</h3><p>An arch in dark grey frames the sea beyond the window. A white-haired old man sits sideways at a tea table, holding a bowl; on the table are a red teapot, a few small teacups and a red thermos. A branch of red flowers hangs from the upper left, and a banana leaf reaches in from the right. On a distant hilltop stands a small domed tower, and three birds fly across the sky. Bold grey outlines and flat, light washes of colour capture an afternoon at a seaside "tea table" in southern Fujian.</p><h3>About the artist</h3><p>Chen Huaxian (born Chen Wenbin) is a Xiamen illustrator and painter of traditional Minnan decorative painting, and a district-level inheritor of Xiamen's Minnan traditional decorative painting craft. He has worked in Minnan decorative painting since 2012 and is known for his line drawing.</p><p class="issue-more">The New Amoyer launches today. It is not a real magazine, but an artist co-creation project paying tribute to The New Yorker, rediscovering this city through illustrators’ eyes.</p><p class="issue-type">Masthead typeface licensed from Shanghai Modeng.</p>',
       lead:'Please send submissions, confirmation forms, and questions by email to <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>.',
       alt:'Use the subject “鹭誌封面｜姓名｜作品名” and attach the original artwork file.<br>In mainland China? Add us on WeChat: thenewamoyer',
       notes:'Submission notes',
@@ -213,6 +251,9 @@
     LANG=l;var t=I18N[l];
     document.getElementById('t-eyebrow').textContent=t.eyebrow;
     document.getElementById('t-statement').textContent=t.statement;
+    document.getElementById('t-issue-title').textContent=t.issueTitle;
+    document.getElementById('t-cover').alt=t.coverAlt;
+    document.getElementById('t-issue-copy').innerHTML=t.issueCopy;
     document.getElementById('cta-lead').innerHTML=t.lead;
     document.getElementById('t-alt').innerHTML=t.alt;
     document.getElementById('notes-title').textContent=t.notes;
