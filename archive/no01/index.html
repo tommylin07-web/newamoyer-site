@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN" id="root">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE NEW AMOYER</title>
+<meta name="description" content="一本只存在于插画里的厦门杂志。2027年1月1日已创刊。An illustrated magazine for Amoy (Xiamen). Launched 1 January 2027.">
+<meta property="og:title" content="THE NEW AMOYER">
+<meta property="og:description" content="鹭誌 No.01｜《茶桌仔》· 陈花现。2027年1月1日已创刊。">
+<meta property="og:image" content="https://newamoyer.com/images/covers/no01-chenhuaxian.jpg">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root{
+    --ink:#2a2724; --body:#3c3833; --soft:#5c564e; --faint:#cfc6b6; --line:#e0d9cc; --paper:#fffefb;
+    --serif:'Cormorant Garamond','Songti SC','STSong',serif;
+    --cn:'Songti SC','STSong','PingFang SC',serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{background:var(--paper);color:var(--ink);font-family:var(--serif);
+       -webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100%}
+
+  .langbtn{position:absolute;top:22px;right:26px;font-family:var(--serif);font-size:13px;
+           letter-spacing:.22em;color:var(--soft);background:none;border:none;cursor:pointer;
+           padding:6px 2px;border-bottom:1px solid transparent;transition:.25s;text-transform:uppercase}
+  .langbtn:hover,.langbtn:focus-visible{color:var(--ink);border-bottom-color:var(--ink);outline:none}
+
+  .page{flex:1;width:100%;max-width:720px;margin:0 auto;padding:72px 24px 48px;position:relative}
+
+  .hero,.cta,.notes{display:flex;flex-direction:column;align-items:center;text-align:center}
+
+  .eyebrow{font-family:var(--cn);font-size:12px;letter-spacing:.18em;color:var(--soft);
+           margin-bottom:36px;line-height:1.7}
+
+  .masthead{display:block;width:min(100%,520px);height:auto;margin:0 auto}
+
+  .rule{display:flex;align-items:center;gap:14px;margin:36px 0}
+  .rule .l{width:54px;height:1px;background:var(--faint)}
+  .rule .d{width:4px;height:4px;border:1px solid var(--faint);transform:rotate(45deg)}
+
+  .statement{font-family:var(--cn);font-size:clamp(16px,2.8vw,19px);font-weight:400;
+             line-height:2;color:var(--body);max-width:28em;letter-spacing:.04em}
+  html[lang="en"] .statement{font-family:var(--serif);font-size:clamp(20px,3.2vw,26px);
+             line-height:1.65;letter-spacing:.01em;max-width:22em}
+
+  .art{margin:44px 0 0;width:100%;max-width:560px}
+
+  .issue{margin:8px 0 0;width:100%;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .issue-title{font-family:var(--cn);font-size:clamp(16px,2.6vw,20px);font-weight:400;
+               line-height:1.7;color:var(--ink);letter-spacing:.04em;max-width:28em}
+  html[lang="en"] .issue-title{font-family:var(--serif);font-size:clamp(20px,3vw,26px);
+               line-height:1.4;letter-spacing:.01em}
+  .cover{display:block;width:min(100%,420px);height:auto;margin:22px auto 0}
+  .issue-copy{margin-top:28px;width:100%;max-width:34em;text-align:left}
+  .issue-copy h3{font-family:var(--cn);font-size:13px;font-weight:400;letter-spacing:.22em;
+                 color:var(--soft);margin:22px 0 8px}
+  .issue-copy h3:first-child{margin-top:0}
+  html[lang="en"] .issue-copy h3{font-family:var(--serif);letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+  .issue-copy p{font-family:var(--cn);font-size:14px;line-height:1.95;color:var(--body);letter-spacing:.03em}
+  html[lang="en"] .issue-copy p{font-family:var(--serif);font-size:17px;line-height:1.65;letter-spacing:.01em}
+  .issue-copy .issue-more{margin-top:22px}
+  .issue-copy .issue-type{margin-top:12px;color:var(--soft)}
+
+  .cta{margin-top:56px;padding-top:8px}
+  .qr{width:196px;height:196px;display:block;background:#fff;border:1px solid var(--line)}
+  .cta-lead{font-family:var(--cn);font-size:14px;letter-spacing:.06em;color:var(--body);
+            line-height:1.9;margin-top:22px;max-width:28em}
+  html[lang="en"] .cta-lead{font-family:var(--serif);font-size:18px;letter-spacing:.01em;font-style:italic}
+  .cta-alt{font-family:var(--cn);font-size:13px;color:var(--soft);margin-top:14px;letter-spacing:.04em;line-height:1.8}
+  html[lang="en"] .cta-alt{font-family:var(--serif);font-size:16px;font-style:italic}
+  .cta-alt a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+  .cta-alt a:hover,.cta-alt a:focus-visible{border-bottom-color:var(--ink);outline:none}
+
+  .notes{margin-top:64px;width:100%}
+  .notes h2{font-family:var(--cn);font-size:13px;font-weight:400;letter-spacing:.28em;color:var(--soft);
+            margin-bottom:28px}
+  html[lang="en"] .notes h2{font-family:var(--serif);letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+  .notes ol{list-style:none;width:100%;max-width:34em;text-align:left;counter-reset:guide}
+  .notes li{counter-increment:guide;display:grid;grid-template-columns:2em 1fr;gap:10px;
+            padding:16px 0;border-top:1px solid var(--line);
+            font-family:var(--cn);font-size:14px;line-height:1.9;color:var(--body);letter-spacing:.03em}
+  .notes li:last-child{border-bottom:1px solid var(--line)}
+  .notes li::before{content:counter(guide,decimal-leading-zero);font-family:var(--serif);
+                    font-size:13px;letter-spacing:.08em;color:var(--soft);padding-top:.2em}
+  html[lang="en"] .notes li{font-family:var(--serif);font-size:17px;line-height:1.65;letter-spacing:.01em}
+
+
+  .faq-link{margin-top:28px;text-align:center;font-family:var(--cn);font-size:13px;letter-spacing:.14em}
+  html[lang="en"] .faq-link{font-family:var(--serif);font-size:15px;letter-spacing:.08em}
+  .faq-link a{color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+  .faq-link a:hover,.faq-link a:focus-visible{color:var(--ink);border-bottom-color:var(--ink);outline:none}
+
+  .socials{margin-top:48px;display:flex;align-items:center;justify-content:center;
+           font-family:var(--serif);font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+  .socials a{color:var(--soft);text-decoration:none;transition:.25s}
+  .socials a:hover,.socials a:focus-visible{color:var(--ink);outline:none}
+
+  footer{text-align:center;padding:28px 24px 36px;font-family:var(--cn);font-size:12px;
+         letter-spacing:.04em;color:var(--soft);line-height:1.8}
+  html[lang="en"] footer{font-family:var(--serif);font-size:13px;letter-spacing:.02em}
+  footer .sister{display:block;margin:0 auto 12px;max-width:34rem}
+  footer .sister a{color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px;transition:.25s}
+  footer .sister a:hover,footer .sister a:focus-visible{color:var(--ink);border-bottom-color:var(--ink);outline:none}
+  footer .sister .tagline{display:block;margin-top:4px;color:#6f6960;font-family:var(--serif);font-size:12px;letter-spacing:.01em;line-height:1.7}
+  footer .law{display:block;margin-top:8px;color:#6f6960;max-width:36em;margin-left:auto;margin-right:auto}
+
+  @media (max-width:560px){
+    .page{padding:64px 20px 36px}
+    .langbtn{top:16px;right:16px}
+    .eyebrow{letter-spacing:.1em;margin-bottom:28px}
+    .masthead{width:min(100%,420px)}
+    .qr{width:176px;height:176px}
+    .notes li{font-size:13.5px}
+    html[lang="en"] .notes li{font-size:16px}
+    .cover{width:min(100%,340px)}
+    .issue-copy p{font-size:13.5px}
+    html[lang="en"] .issue-copy p{font-size:16px}
+  }
+  /* NO.02 and archive */
+  .issue-title{text-wrap:balance}
+  html[lang="zh-CN"] .page .issue .issue-title{max-width:100%;letter-spacing:0}
+  .archive-link,.archive-home{width:100%;margin:32px 0 36px;padding:22px 0 0;border-top:1px solid var(--line);text-align:center;font-family:var(--cn);font-size:15px;line-height:1.8}
+  html[lang="en"] .archive-link,html[lang="en"] .archive-home{font-family:var(--serif);font-size:17px}
+  .archive-link a,.archive-home a{color:var(--ink);text-underline-offset:4px}
+  .issue .issue-type:not(.first-more){margin-top:0}
+  .issue .extra-line{margin-top:14px}
+</style>>
+</head>
+<body>
+  <div class="page">
+    <button class="langbtn" id="langbtn" type="button" aria-label="Switch language">EN</button>
+
+    <section class="hero" aria-labelledby="masthead-title">
+      <p class="eyebrow" id="t-eyebrow">2027年1月1日已创刊 · Launched 1 January 2027</p>
+      <h1 id="masthead-title" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">THE NEW AMOYER</h1>
+      <img class="masthead" src="masthead-the-new-amoyer-dark.png" width="959" height="179" alt="THE NEW AMOYER">
+
+      <div class="rule" aria-hidden="true"><span class="l"></span><span class="d"></span><span class="l"></span></div>
+
+      <section class="issue" id="issue" aria-labelledby="t-issue-title">
+        <h2 class="issue-title" id="t-issue-title">鹭誌 No.01｜《茶桌仔》· 陈花现，NO.01，2027年1月1日</h2>
+        <img class="cover" id="t-cover" src="images/covers/no01-chenhuaxian.jpg" width="1200" height="1600" alt="鹭誌创刊号封面：陈花现《茶桌仔》">
+        <div class="issue-copy" id="t-issue-copy">
+          <h3>作品简介</h3>
+          <p>一道深灰拱门框住窗外的海。白发老人侧身坐在茶桌仔前，手里端着碗，桌上摆着红色茶壶、几只小茶杯和一只红色暖水瓶。左上角垂下一枝红花，右边探进一片芭蕉叶。远处山丘顶上立着一座圆顶小塔，天上飞过三只鸟。粗灰线勾轮廓，平涂淡彩，画的是闽南临海「茶桌仔」的一个午后。</p>
+          <h3>作者小传</h3>
+          <p>陈花现，本名陈文滨，厦门插画师、闽南传统彩绘作者，厦门市闽南传统彩绘技艺区级传承人。2012 年起从事闽南传统彩绘创作，作品以线描见长。</p>
+          <p class="issue-more">《鹭誌 The New Amoyer》今天创刊。鹭誌不是一本真的杂志，而是一个致敬《纽约客》的艺术家共创项目，用插画师的眼睛重新发现这座城市。创刊号用陈花现的《茶桌仔》开场，这一周每天会发一张厦门城市插画封面。</p>
+          <p class="issue-type">刊头字体获上海摩登体授权使用。</p>
+        </div>
+      </section>
+
+      <nav class="archive-home" id="archive-home"><a href="/?lang=zh">← 返回首页，查看最新一期</a></nav>
+<p class="statement" id="t-statement">一本只存在于插画里的厦门杂志。2027 年 1 月 1 日创刊，创刊那一周每天一张封面。</p>
+
+      <!-- 淡雅线条:鼓浪屿华侨建筑(外廊拱券)· 棕榈 · 白鹭 · 轮渡 -->
+      <svg class="art" viewBox="0 0 560 168" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g stroke="#b3aa9a" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+          <g stroke="#c4bbaa">
+            <line x1="200" y1="78" x2="200" y2="40"/>
+            <line x1="200" y1="78" x2="176" y2="48"/>
+            <line x1="200" y1="78" x2="224" y2="48"/>
+            <line x1="200" y1="78" x2="156" y2="62"/>
+            <line x1="200" y1="78" x2="244" y2="62"/>
+          </g>
+          <path d="M34 138 C140 133 230 142 320 138 S470 133 528 138"/>
+          <path d="M150 138 V96 H252 V138"/>
+          <path d="M142 96 L201 80 L260 96"/>
+          <path d="M162 138 V120 Q162 110 174 110 Q186 110 186 120 V138"/>
+          <path d="M196 138 V120 Q196 110 208 110 Q220 110 220 120 V138"/>
+          <path d="M230 138 V120 Q230 110 242 110 Q242 110 242 120 V138"/>
+          <line x1="150" y1="104" x2="252" y2="104"/>
+          <path d="M300 138 C298 120 296 104 300 90"/>
+          <path d="M300 90 C312 84 326 86 336 94 M300 90 C310 78 326 74 338 76 M300 90 C290 78 276 76 266 80 M300 90 C292 82 280 82 270 90"/>
+          <path d="M430 136 Q452 142 474 136 L470 130 H434 Z"/>
+          <rect x="444" y="122" width="18" height="8"/>
+          <line x1="450" y1="122" x2="450" y2="113"/>
+          <path d="M450 113 q7 -5 2 -11 q-4 -5 2 -11"/>
+          <path d="M96 62 q11 -8 20 0 q9 -8 20 0" stroke="#bdb4a4"/>
+          <path d="M118 88 q7 -5 13 0 q7 -5 13 0" stroke="#c9c0b0"/>
+        </g>
+      </svg>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-lead">
+      <img style="display:none" hidden class="qr" width="396" height="396" alt="">
+      <p class="cta-lead" id="cta-lead">添加鹭誌微信：thenewamoyer<br>（TheNewAmoyer | 鹭誌）。投稿和沟通都在这里。<br>加好友时请备注「投稿＋名字」。</p>
+      <p class="cta-alt" id="t-alt">备选：高清原图及海外作者投稿，可发送至 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>。邮件标题请写「鹭誌封面｜姓名｜作品名」，作品请附原文件。</p>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">征集须知</h2>
+      <ol>
+        <li id="t-g1">竖版 3:4，JPG 或 PNG，长边不少于 2000 像素，顶部约 18% 留给刊头。</li>
+        <li id="t-g2">手绘、数字插画、拼贴都可以；不收摄影和 AI 生成的作品。</li>
+        <li id="t-g3">非独家授权，版权始终归作者；创刊季为非商业展示，无稿费。以后如有商业开发，另签分成协议。</li>
+        <li id="t-g4">发布前会把加好刊头的效果图发给作者确认。</li>
+      </ol>
+    </section>
+
+    <p class="faq-link"><a href="/faq/" id="t-faq">作者问答与信息确认</a></p>
+
+    <nav class="socials" aria-label="社交媒体">
+      <a href="https://www.instagram.com/newamoyer/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </div>
+
+  <footer>
+    <span class="sister">
+      <a href="https://smartxiamen.com/" target="_blank" rel="noopener">SmartXiamen</a>
+      <span class="tagline">The insider English guide to Xiamen: local guides, private tours, events &amp; jobs for foreigners</span>
+    </span>
+    <span id="t-credit">刊头字体获上海摩登体授权使用。 · © 2027</span>
+    <span class="law" id="t-law">向《纽约客》封面艺术传统致敬的独立原创项目，与 The New Yorker / Condé Nast 无关联</span>
+  </footer>
+
+<script>
+  var LANG='zh';
+  var I18N={
+    zh:{
+      eyebrow:'2027年1月1日已创刊 · Launched 1 January 2027',
+      statement:'一本只存在于插画里的厦门杂志。2027 年 1 月 1 日创刊，创刊那一周每天一张封面。',
+      issueTitle:'鹭誌 No.01｜《茶桌仔》· 陈花现，NO.01，2027年1月1日',
+      coverAlt:'鹭誌创刊号封面：陈花现《茶桌仔》',
+      issueCopy:'<h3>作品简介</h3><p>一道深灰拱门框住窗外的海。白发老人侧身坐在茶桌仔前，手里端着碗，桌上摆着红色茶壶、几只小茶杯和一只红色暖水瓶。左上角垂下一枝红花，右边探进一片芭蕉叶。远处山丘顶上立着一座圆顶小塔，天上飞过三只鸟。粗灰线勾轮廓，平涂淡彩，画的是闽南临海「茶桌仔」的一个午后。</p><h3>作者小传</h3><p>陈花现，本名陈文滨，厦门插画师、闽南传统彩绘作者，厦门市闽南传统彩绘技艺区级传承人。2012 年起从事闽南传统彩绘创作，作品以线描见长。</p><p class="issue-more">《鹭誌 The New Amoyer》今天创刊。鹭誌不是一本真的杂志，而是一个致敬《纽约客》的艺术家共创项目，用插画师的眼睛重新发现这座城市。创刊号用陈花现的《茶桌仔》开场，这一周每天会发一张厦门城市插画封面。</p><p class="issue-type">刊头字体获上海摩登体授权使用。</p>',
+      lead:'添加鹭誌微信：thenewamoyer<br>（TheNewAmoyer | 鹭誌）。投稿和沟通都在这里。<br>加好友时请备注「投稿＋名字」。',
+      alt:'备选：高清原图及海外作者投稿，可发送至 <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>。邮件标题请写「鹭誌封面｜姓名｜作品名」，作品请附原文件。',
+      notes:'征集须知',
+      g1:'竖版 3:4，JPG 或 PNG，长边不少于 2000 像素，顶部约 18% 留给刊头。',
+      g2:'手绘、数字插画、拼贴都可以；不收摄影和 AI 生成的作品。',
+      g3:'非独家授权，版权始终归作者；创刊季为非商业展示，无稿费。以后如有商业开发，另签分成协议。',
+      g4:'发布前会把加好刊头的效果图发给作者确认。',
+      faq:'作者问答与信息确认',
+      credit:'刊头字体获上海摩登体授权使用。 · © 2027',
+      law:'向《纽约客》封面艺术传统致敬的独立原创项目，与 The New Yorker / Condé Nast 无关联',
+      qrAlt:'',
+      btn:'EN', html:'zh-CN', title:'THE NEW AMOYER'
+    },
+    en:{
+      eyebrow:'2027年1月1日已创刊 · Launched 1 January 2027',
+      statement:'An illustrated magazine for Amoy (Xiamen). Launched 1 January 2027, with one cover a day through launch week.',
+      issueTitle:'The New Amoyer No.01 — Tea Table (茶桌仔) by Chen Huaxian, January 1, 2027',
+      coverAlt:'鹭誌创刊号封面：陈花现《茶桌仔》',
+      issueCopy:'<h3>Artwork</h3><p>An arch in dark grey frames the sea beyond the window. A white-haired old man sits sideways at a tea table, holding a bowl; on the table are a red teapot, a few small teacups and a red thermos. A branch of red flowers hangs from the upper left, and a banana leaf reaches in from the right. On a distant hilltop stands a small domed tower, and three birds fly across the sky. Bold grey outlines and flat, light washes of colour capture an afternoon at a seaside "tea table" in southern Fujian.</p><h3>About the artist</h3><p>Chen Huaxian (born Chen Wenbin) is a Xiamen illustrator and painter of traditional Minnan decorative painting, and a district-level inheritor of Xiamen\'s Minnan traditional decorative painting craft. He has worked in Minnan decorative painting since 2012 and is known for his line drawing.</p><p class="issue-more">The New Amoyer launches today. It is not a real magazine, but an artist co-creation project paying tribute to The New Yorker, rediscovering this city through illustrators’ eyes.</p><p class="issue-type">Masthead typeface licensed from Shanghai Modeng.</p>',
+      lead:'Please send submissions, confirmation forms, and questions by email to <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>.',
+      alt:'Use the subject “鹭誌封面｜姓名｜作品名” and attach the original artwork file.<br>In mainland China? Add us on WeChat: thenewamoyer',
+      notes:'Submission notes',
+      g1:'Portrait 3:4. JPG or PNG, long edge at least 2000 px. Keep the top ~18% free for the masthead.',
+      g2:'Hand-drawn, digital and collage work welcome. No photography, no AI-generated work.',
+      g3:'Non-exclusive licence; you keep the copyright. Launch season is a non-commercial showcase, without fees. Any future commercial use is covered by a separate revenue-sharing agreement.',
+      g4:'Before publishing, we send you the cover mock-up with the masthead for approval.',
+      faq:'Author Q&A and confirmation',
+      credit:'Masthead typeface licensed from Shanghai Modeng. · © 2027',
+      law:'An independent tribute to the cover-art tradition of The New Yorker. Not affiliated with The New Yorker / Condé Nast.',
+      qrAlt:'',
+      btn:'中', html:'en', title:'THE NEW AMOYER'
+    }
+  };
+  function applyLang(l){
+    LANG=l;var t=I18N[l];
+    document.getElementById('t-eyebrow').textContent=t.eyebrow;
+    document.getElementById('t-statement').textContent=t.statement;
+    document.getElementById('t-issue-title').textContent=t.issueTitle;
+    document.getElementById('t-cover').alt=t.coverAlt;
+    document.getElementById('t-issue-copy').innerHTML=t.issueCopy;
+    document.getElementById('cta-lead').innerHTML=t.lead;
+    document.getElementById('t-alt').innerHTML=t.alt;
+    document.getElementById('notes-title').textContent=t.notes;
+    document.getElementById('t-g1').textContent=t.g1;
+    document.getElementById('t-g2').textContent=t.g2;
+    document.getElementById('t-g3').textContent=t.g3;
+    document.getElementById('t-g4').textContent=t.g4;
+    document.getElementById('t-faq').textContent=t.faq;
+    document.getElementById('t-credit').textContent=t.credit;
+    document.getElementById('t-law').textContent=t.law;
+    document.querySelector('.qr').alt=t.qrAlt;
+    document.getElementById('langbtn').textContent=t.btn;
+    document.getElementById('root').lang=t.html;
+    document.title=t.title;
+  }
+  document.getElementById('langbtn').addEventListener('click',function(){
+    applyLang(LANG==='zh'?'en':'zh');
+  });
+</script>
+<script>
+(function(){
+  var previous=applyLang;
+  var homes={"zh": "<a href=\"/?lang=zh\">← 返回首页，查看最新一期</a>", "en": "<a href=\"/?lang=en\">← Back to home for the latest issue</a>"};
+  applyLang=function(l){
+    previous(l);
+    document.getElementById('archive-home').innerHTML=homes[l];
+  };
+  var q=new URLSearchParams(location.search).get('lang');
+  if(q==='zh'||q==='en') applyLang(q);
+})();
+</script>
+</body>
+</html>
